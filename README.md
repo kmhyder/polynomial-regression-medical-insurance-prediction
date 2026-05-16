@@ -38,7 +38,6 @@ The dataset is taken from Kaggle:
 - NumPy
 - Scikit-learn
 - Matplotlib
-- Seaborn
 
 ---
 
